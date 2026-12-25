@@ -422,3 +422,40 @@ Explore execution under constrained computational resources.
 ## License
 
 Apache License 2.0.
+
+## Related Work & Research Inspiration
+
+This project explores the intersection of heterogeneous agent orchestration, inference routing, resource-aware scheduling, and reliable execution.
+
+The following research and existing systems provide relevant background and inspiration:
+
+### Research
+
+- [Next-Concept Modeling (NCM) — Stanford Hazy Research](https://hazyresearch.stanford.edu/blog/2026-10-12-ncm) — Explores parallel generation through hierarchical concept representations. Relevant to understanding inference efficiency and parallelism at the model level.
+
+- [Smoothie — Stanford Hazy Research](https://hazyresearch.stanford.edu/blog/2024-12-10-smoothie) — Explores label-free inference-time LLM routing and output selection across multiple models.
+
+- [AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation](https://arxiv.org/abs/2308.08155) — Explores collaborative workflows involving multiple conversational agents.
+
+- [FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance](https://arxiv.org/abs/2305.05176) — Investigates cost-aware strategies for selecting and combining language models.
+
+- [RouteLLM: Learning to Route LLMs with Preference Data](https://arxiv.org/abs/2406.18665) — Investigates routing between language models based on performance and cost trade-offs.
+
+### Existing Systems
+
+- [LangGraph](https://github.com/langchain-ai/langgraph) — Stateful agent orchestration and checkpointing.
+- [LiteLLM](https://github.com/BerriAI/litellm) — Unified model interfaces, routing, and fallback mechanisms.
+- [OpenHands](https://github.com/All-Hands-AI/OpenHands) — Software engineering agent infrastructure.
+- [Temporal](https://temporal.io/) — Durable workflow execution and failure recovery.
+- [Ray](https://github.com/ray-project/ray) — Distributed execution and resource scheduling.
+- [Ollama](https://github.com/ollama/ollama) — Local model inference.
+- [vLLM](https://github.com/vllm-project/vllm) — High-throughput language model inference and serving.
+- [MLX](https://github.com/ml-explore/mlx) — Machine learning framework optimized for Apple Silicon.
+
+### Relationship to This Project
+
+Rather than proposing a new model architecture or replacing existing inference engines, this project explores how heterogeneous agents and inference backends can be coordinated while preserving execution state, accounting for resource constraints, and maintaining reliable task continuation.
+
+This is an exploratory personal engineering project. No research novelty or performance improvements are claimed at this stage.
+
+This section will evolve as I review additional literature, investigate existing implementations, and conduct experiments.
